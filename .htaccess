@@ -1,0 +1,10 @@
+# PHP configuration for handling large image uploads
+php_value post_max_size 25M
+php_value upload_max_filesize 15M
+php_value memory_limit 256M
+php_value max_execution_time 300
+
+# Enable URL rewriting
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
